@@ -1,0 +1,17 @@
+# Default topics for the collector (`python -m sentiment_tracker.collect` without --topic)
+# and for the scheduled GitHub Actions template (ops/github-actions/collect.yml).
+# Command-line flags override every value in this file.
+
+topics = [
+    "Electric vehicles",
+    "AI regulation",
+    "Remote work",
+]
+
+# Available: google_news, hackernews, reddit (reddit is skipped unless credentials are set)
+sources = ["google_news", "hackernews", "reddit"]
+
+limit = 60          # max items per source and topic
+days = 7            # lookback window in days
+model = "auto"      # "auto" (transformer, VADER fallback), "vader" or a Hugging Face model id
+subreddits = ["all"]

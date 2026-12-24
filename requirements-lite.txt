@@ -1,0 +1,10 @@
+# Lightweight install without torch/transformers: only the VADER model is available
+# (choose "Lightweight - VADER" in the app or pass --model vader to the collector).
+# Useful for memory-limited hosts such as Streamlit Community Cloud.
+streamlit>=1.50
+plotly>=5.24
+pandas>=2.2
+requests>=2.32
+feedparser>=6.0.11
+praw>=7.8
+vaderSentiment>=3.3.2
